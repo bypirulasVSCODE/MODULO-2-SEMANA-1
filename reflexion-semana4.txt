@@ -1,0 +1,9 @@
+La posibilidad de que las comunidades desarrollen sus propias herramientas tecnológicas con Node.js fortalece la autonomía y la innovación local
+Al usar tecnologías abiertas, se evita la dependencia de soluciones propietarias que pueden ser costosas o limitadas  
+Esto permite adaptar las aplicaciones a las necesidades específicas de la comunidad, garantizando mayor pertinencia y utilidad  
+Además, fomenta la transparencia, ya que el código abierto puede ser revisado y mejorado colectivamente
+El aprendizaje compartido impulsa la formación de capacidades técnicas dentro de la comunidad  
+Node.js, por su flexibilidad y rapidez, facilita la creación de proyectos escalables y accesibles  
+La colaboración en torno a estas herramientas promueve la participación ciudadana y el trabajo en equipo
+También se generan oportunidades de emprendimiento y empleo en el ámbito digital 
+En conclusión, construir con tecnologías abiertas no solo potencia la innovación, sino que fortalece la identidad y sostenibilidad de las iniciativas ciudadanas  
